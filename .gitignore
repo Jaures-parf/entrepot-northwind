@@ -1,0 +1,21 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+~$*
+
+# Visual Studio, SSIS, SSAS
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.ispac
+
+# Fichiers du cours, non redistribués
+*.accdb
+Entrepot_Reference_Projet2.sql

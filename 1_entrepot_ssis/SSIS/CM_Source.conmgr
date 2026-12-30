@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="CM_Source"
+  DTS:DTSID="{11C76DA3-0F5D-4593-9EC9-F081742693DF}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost\INF5173;Initial Catalog=NorthwindSource;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Projet1_SSIS-{11C76DA3-0F5D-4593-9EC9-F081742693DF}localhost\INF5173.NorthwindSource;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
